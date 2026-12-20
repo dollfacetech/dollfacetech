@@ -1,1 +1,41 @@
+# Jasmine Janaé Charleston
 
+**Entry-Level IT Help Desk / Technical Support | DollfaceTech**
+
+Entry-level IT support candidate with hands-on service desk training, 74 resolved practice tickets, and a customer-facing work history. I work a problem one step at a time, explain what I'm doing in plain language, and follow through until it's fixed.
+
+Based in the Tallahassee, FL area. Background in audio technology and music production, including building, testing, and deploying a web-based audio mixing tool. Reliable, calm under pressure, and a clear communicator.
+
+## Education & Certifications
+
+- **Associate of Science in Graphic Design** — Tallahassee Community College
+- **Google IT Support Professional Certificate** (Coursera, in progress) — Course 1, Technical Support Fundamentals: Modules 1–5 completed; final Module 6 (Troubleshooting) completing December 2026
+- **ServiceDesk-Simulator** — First-Line Support and IT Support Foundations ranks earned; 1,645 points, 10 achievement badges
+
+## Technical Skills
+
+- **Help desk practice:** 74 simulated service desk tickets — first-line troubleshooting, prioritizing issues, clear ticket notes
+- **Troubleshooting:** isolating hardware vs. software vs. settings; testing fixes and confirming the result before closing out
+- **Devices & systems:** macOS, iOS / iPadOS, phones, tablets, printers, Alexa and smart-home devices, Wi-Fi-connected devices
+- **Web & coding practice:** live web-app testing, detailed bug reporting, beginner HTML, CSS, JavaScript, and Python
+- **Customer support:** clear communication with non-technical users, accurate documentation and follow-through
+
+## Projects
+
+### StemRush — Stem-Mixing Web App
+A web app that turns separate audio stems into a clean, TV-ready mix in minutes.
+
+- Tested per-stem controls, waveforms, effects, tempo detection, loudness checks, presets, and ZIP delivery
+- Reported bugs in enough detail to be reproduced and fixed, then verified fixes across devices
+- Deployed live on Cloudflare
+
+**Live site:** https://stemrush.stemrushaudio.workers.dev
+
+### Help Desk Ticket Tracker *(in progress)*
+A small web tool I'm building to track support tickets from open to resolved, with the resolution written down before a ticket can close — so every fix becomes part of a knowledge base.
+
+---
+
+**DollfaceTech** is the home for the projects I'm building: small, helpful software, one finished tool at a time.
+
+📫 janaeenimsaj@gmail.com
