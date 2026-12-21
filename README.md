@@ -31,8 +31,15 @@ A web app that turns separate audio stems into a clean, TV-ready mix in minutes.
 
 **Live site:** https://stemrush.stemrushaudio.workers.dev
 
-### Help Desk Ticket Tracker *(in progress)*
+### Help Desk Ticket Tracker 
 A small web tool I'm building to track support tickets from open to resolved, with the resolution written down before a ticket can close — so every fix becomes part of a knowledge base.
+
+### Scam Message Checker 
+Paste a suspicious text or email and it scores the message against the known moves scammers make — urgency, unusual payment methods, requests for secret information, and links — then explains every red flag it finds in plain words.
+
+- Red flag scoring
+- Color - coded risk levels
+- Plain language reasons
 
 ---
 
