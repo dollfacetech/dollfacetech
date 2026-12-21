@@ -45,4 +45,4 @@ Paste a suspicious text or email and it scores the message against the known mov
 
 **DollfaceTech** is the home for the projects I'm building: small, helpful software, one finished tool at a time.
 
-📫 janaeenimsaj@gmail.com
+📫 dollfacetech@gmail.com
