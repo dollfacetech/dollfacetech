@@ -9,7 +9,7 @@ Based in the Tallahassee, FL area. Background in audio technology and music prod
 ## Education & Certifications
 
 - **Associate of Science in Graphic Design** — Tallahassee Community College
-- **Google IT Support Professional Certificate** (Coursera, in progress) — Course 1, Technical Support Fundamentals: Modules 1–5 completed; final Module 6 (Troubleshooting) completing December 2026
+- **Google IT Support Professional Certificate** (Coursera, in progress) — Course 1, Technical Support Fundamentals: completed December 22, 2026 (verify certificate, Credential ID: BJA5HQ4XGTDN); remaining courses in progress
 - **ServiceDesk-Simulator** — First-Line Support and IT Support Foundations ranks earned; 1,645 points, 10 achievement badges
 
 ## Technical Skills
