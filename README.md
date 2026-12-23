@@ -9,7 +9,7 @@ Based in the Tallahassee, FL area. Background in audio technology and music prod
 ## Education & Certifications
 
 - **Associate of Science in Graphic Design** — Tallahassee Community College
-- **Google IT Support Professional Certificate** (Coursera, in progress) — Course 1, Technical Support Fundamentals: completed December 22, 2026 (verify certificate, Credential ID: BJA5HQ4XGTDN); remaining courses in progress
+- **Google IT Support Professional Certificate** (Coursera, in progress) — Course 1, Technical Support Fundamentals: **completed December 22, 2026** ([verify certificate](https://www.coursera.org/account/accomplishments/records/BJA5HQ4XGTDN), Credential ID: BJA5HQ4XGTDN); remaining courses in progress
 - **ServiceDesk-Simulator** — First-Line Support and IT Support Foundations ranks earned; 1,645 points, 10 achievement badges
 
 ## Technical Skills
@@ -31,15 +31,20 @@ A web app that turns separate audio stems into a clean, TV-ready mix in minutes.
 
 **Live site:** https://stemrush.stemrushaudio.workers.dev
 
-### Help Desk Ticket Tracker 
-A small web tool I'm building to track support tickets from open to resolved, with the resolution written down before a ticket can close — so every fix becomes part of a knowledge base.
+### Help Desk Ticket Tracker
+A small web tool for tracking support tickets from open to resolved, with one rule baked in: a resolution is required before a ticket can close, so every fix becomes part of a knowledge base.
 
-### Scam Message Checker 
-Paste a suspicious text or email and it scores the message against the known moves scammers make — urgency, unusual payment methods, requests for secret information, and links — then explains every red flag it finds in plain words.
+**Live site:** https://dollfacetech.github.io/ticket-tracker/
 
-- Red flag scoring
-- Color - coded risk levels
-- Plain language reasons
+### Scam Message Checker
+Paste a suspicious text or email and it scores the message against the known moves scammers make — urgency, unusual payment methods, requests for secret information, and links — then explains every red flag in plain words. It rates low, medium, or high risk and never promises a message is "safe." Everything runs in the browser; nothing is sent or stored.
+
+**Live site:** https://dollfacetech.github.io/scam-message-checker/
+
+### Dollface Cribs Wallpaper Studio
+A Sims 4 wallpaper generator: pick an elegant preset or your own colors and pattern — marble, diamond crisscross, arches, pin dots — and it builds a ready-to-use Sims 4 package file right in the browser. Every download gets its own catalog thumbnail and fresh internal IDs, so wallpapers sit side by side in the game instead of replacing each other. No uploads; the whole file is built on the player's device.
+
+**Live site:** https://dollfacetech.github.io/dollface-cribs-wallpaper-studio/
 
 ---
 
