@@ -54,16 +54,10 @@ A calculator for anyone who wants to pay off a car loan or credit card faster us
 - Calculates the monthly payment needed to finish by your chosen date
 - Compares that plan with what you pay now: interest saved and months sooner
 - Warns about empty boxes, past dates and payments that are too low
-
-## Built with
-HTML, CSS and JavaScript
-
-## What I learned
-Reading user input, doing loan math, using if/else checks, debugging and designing for phones.
-
-## Note
-Results are estimates. Lenders calculate interest differently, so check how yours applies extra or partial payments.
+- 
 **Live site:** https://dollfacetech.github.io/debt-calculator/
+
+
 ---
 
 **DollfaceTech** is the home for the projects I'm building: small, helpful software, one finished tool at a time.
