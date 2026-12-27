@@ -63,7 +63,7 @@ Reading user input, doing loan math, using if/else checks, debugging and designi
 
 ## Note
 Results are estimates. Lenders calculate interest differently, so check how yours applies extra or partial payments.
-
+**Live site:** https://dollfacetech.github.io/debt-calculator/
 ---
 
 **DollfaceTech** is the home for the projects I'm building: small, helpful software, one finished tool at a time.
